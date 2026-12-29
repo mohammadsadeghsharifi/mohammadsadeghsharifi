@@ -19,8 +19,7 @@ I enjoy turning raw security telemetry into actionable detections, documenting f
 ![Splunk](https://img.shields.io/badge/SPLUNK-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/WAZUH-0066CC?style=for-the-badge)
 
-### Detection & Threat Hunting
-[![Sigma]([https://img.shields.io/badge/SIGMA-DETECTION%20RULES-333333?style=for-the-badge)](https://github.com/mohammadsadeghsharifi/sigma-rules](https://github.com/mohammadsadeghsharifi/detection-rules/blob/main/suspicious_linux_discovery_commands.yml))
+### Detection & Threat Hunting![Sigma](https://img.shields.io/badge/SIGMA-DETECTION%20RULES-333333?style=for-the-badge)
 ![Sysmon](https://img.shields.io/badge/SYSMON-WINDOWS%20TELEMETRY-0078D6?style=for-the-badge)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-MAPPING-8B0000?style=for-the-badge)
 
